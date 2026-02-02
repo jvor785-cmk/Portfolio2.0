@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Saaeb Saad — Frontend & Game Developer</title>
+    <meta name="description" content="Saaeb Saad — Front-end Developer, Game Developer and Software Developer. Portfolio showcasing projects, skills, and contact information.">
+    <meta name="keywords" content="Saaeb Saad, Front-end, Game Developer, Portfolio, JavaScript, Godot">
+    <meta name="author" content="Saaeb Saad">
+    <link rel="canonical" href="https://saaeb.netlify.app/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Saaeb Saad — Programmer Portfolio">
+    <meta property="og:description" content="Front-end and Game Developer showcasing projects and skills.">
+    <meta property="og:image" content="https://saaeb.netlify.app/Images/cropped_circle_image.png">
+    <meta property="og:url" content="https://saaeb.netlify.app/">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Saaeb Saad — Programmer Portfolio">
+    <meta name="twitter:description" content="Front-end and Game Developer showcasing projects and skills.">
+    <meta name="twitter:image" content="https://saaeb.netlify.app/Images/cropped_circle_image.png">
+
+    <meta name="theme-color" content="#72a1de">
+
+    <link rel="icon" href="Images/cropped_circle_image.png" type="image/png">
+    <link rel="apple-touch-icon" href="Images/cropped_circle_image.png">
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Resource hints for external icon CDN -->
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="dns-prefetch" href="https://unpkg.com">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <meta name="robots" content="index, follow">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="container">
+        <!-- Decorative background video (lazy-loaded) -->
+        <video class="back-vid" loop muted playsinline preload="none" aria-hidden="true" data-autoplay="true">
+            <source data-src="Videos/galaxy.mp4" type="video/mp4">
+        </video>
+
+        <header class="site-header" role="banner">
+            <div class="header-inner">
+                <div class="header-left">
+                    <a href="#home" class="logo-link">
+                        <img src="Images/cropped_circle_image.png" alt="Saaeb Saad — logo" class="logo" loading="eager" width="48" height="48">
+                    </a>
+                    <h1 class="site-title"><span class="name-highlight">Saaeb</span> Saad</h1>
+                </div>
+
+                <nav class="main-nav" role="navigation" aria-label="Main navigation">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-icons">
+                    <a href="https://github.com/saaeb1oq7" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class='bx bxl-github'></i>
+                    </a>
+                    <a href="https://discordapp.com/users/1005177056050561066" target="_blank" rel="noopener noreferrer" aria-label="Discord">
+                        <i class='bx bxl-discord-alt'></i>
+                    </a>
+                    <a href="https://t.me/Saaeb" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                        <i class='bx bxl-telegram'></i>
+                    </a>
+                </div>
+
+                <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
+                    <i class="bx bx-menu" aria-hidden="true"></i>
+                </button>
+            </div>
+        </header>
+
+        <aside class="sidebar" id="sidebar" role="complementary" aria-hidden="true">
+            <button class="sidebar-close" aria-label="Close menu">
+                <i class="bx bx-x" aria-hidden="true"></i>
+            </button>
+            
+            <nav class="sidebar-nav" aria-label="Sidebar navigation">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-icons">
+                <a href="https://github.com/saaeb1oq7" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class='bx bxl-github'></i>
+                </a>
+                <a href="https://discord.com/" target="_blank" rel="noopener noreferrer" aria-label="Discord">
+                    <i class='bx bxl-discord-alt'></i>
+                </a>
+                <a href="https://t.me/Saaeb" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                    <i class='bx bxl-telegram'></i>
+                </a>
+            </div>
+        </aside>
+
+        <main id="main-content" tabindex="-1">
+            <!-- Small decorative video box (lazy-loaded) -->
+            <div class="blackhole-box" aria-hidden="true">
+                <video loop muted playsinline preload="none" data-autoplay="true">
+                    <source data-src="Videos/blackhole.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <section id="home" class="hero">
+                <div class="hero-content">
+                    <div class="hero-info" data-stagger-group="hero" data-mobile-center>
+                        <div class="hero-badge">
+                            <i class='bx bxl-sketch' aria-hidden="true"></i>
+                            <span>Programmer Portfolio</span>
+                        </div>
+
+                        <h2 class="hero-title">
+                            Providing <span class="text-gradient">the best</span> User <span class="text-gradient">Experience</span>
+                        </h2>
+
+                        <p class="hero-description">
+                            I am a Front-end developer, Game Developer, and Software Developer with experience in web applications, games, and software solutions. My goal is to create efficient and user-friendly applications.
+                        </p>
+
+                        <a class="btn btn-primary" href="#contact">
+                            <i class='bx bx-send' aria-hidden="true"></i> 
+                            Contact Me
+                        </a>
+                    </div>
+
+                    <div class="hero-visual" data-stagger-group="hero">
+                        <video class="hero-video" loop muted playsinline preload="none" aria-hidden="true" data-autoplay="true" fetchpriority="high">
+                            <source data-src="Videos/hero-video.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <button class="scroll-down" aria-label="Scroll down to next section">
+                    <i class="bx bx-chevron-down" aria-hidden="true"></i>
+                </button>
+            </section>
+
+            <section id="about" class="section about-section">
+                <!-- Redesigned About Section -->
+                <section class="about-hero">
+                    <div class="about-hero-inner">
+                        <img src="Images/cropped_circle_image.png" alt="Saaeb's profile photo" class="about-hero-avatar" loading="lazy">
+                        <div class="about-hero-content">
+                            <h2 class="about-hero-title">Hi, I'm Saaeb <span aria-label="waving hand" role="img">👋</span></h2>
+                            <p class="about-hero-desc">Front-end & Game Developer passionate about building smooth, engaging digital experiences. Based in Kirkuk, Iraq. Open to remote work and global opportunities.</p>
+                        </div>
+                    </div>
+                </section>
+                <br>
+                <section class="about-hero">
+                    <div class="about-hero-inner">
+                        <img src="Images/grid2.png" alt="Saaeb's profile photo" class="about-hero-avatar" loading="lazy">
+                        <div class="about-hero-content">
+                            <h2 class="about-hero-title">Tech-Stack<span aria-label="waving hand" role="img"> 💻</span></h2>
+                            <p class="about-hero-desc">HTML, CSS, JavaScript, Java, Python, Godot, GDScript, Making smooth and engaging user experiences for both web and game applications.</p>
+                        </div>
+                    </div>
+                </section>
+                <br>
+                <section class="about-hero">
+                    <div class="about-hero-inner">
+                        <video src="Videos/glob.mp4" alt="Saaeb's profile photo" class="about-hero-avatar" loading="lazy" autoplay muted loop playsinline></video>
+                        <div class="about-hero-content">
+                            <h2 class="about-hero-title">Timezones & location <span aria-label="waving hand" role="img">🌍</span></h2>
+                            <p class="about-hero-desc">I'm based in Kirkuk, Iraq (UTC+3). I'm open to remote work and global opportunities.</p>
+                        </div>
+                    </div>
+                </section>
+                <br>
+                <section class="about-hero">
+                    <div class="about-hero-inner">
+                        <img src="Images/grid4.png" alt="Saaeb's profile photo" class="about-hero-avatar" loading="lazy">
+                        <div class="about-hero-content">
+                            <h2 class="about-hero-title">My passion for coding <span aria-label="waving hand" role="img">🔥</span></h2>
+                            <p class="about-hero-desc">I'm a passionate Front-end & Game Developer based in Kirkuk, Iraq. I love creating smooth, engaging digital experiences for both web and game applications.</p>
+                        </div>
+                    </div>
+                </section>
+            </section>
+            <br>
+
+            <section id="projects" class="section projects-section">
+                <h2 class="section-title autoDisplay">My Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-info fadeInRight">
+                            <h3 class="project-title">Java <span class="text-gradient">Repository</span></h3>
+                            <p class="project-description">
+                                A Repository of Java Programs including simple and complex programs with comments for learning and reference purposes. -- Codingal
+                            </p>
+                            <!-- CUSTOMIZE: Change data-project="project1" to link to your project, change button text -->
+                            <button class="btn btn-primary view-project" data-project="project1">View Project</button>
+                        </div>
+                        
+                        <div class="project-visual" data-stagger-group="projects">
+                            <img src="Images/project1.png" alt="Interactive Web Application project screenshot" loading="lazy" width="600" height="360">
+                        </div>
+                    </div>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-info fadeInRight">
+                            <h3 class="project-title">Interactive <span class="text-gradient">Web</span> Application</h3>
+                            <p class="project-description">A Website showcasing industrial school studies in Iraq with books and lieutenant. Making it easier to get useful information about industrial studies before entering.</p>
+                            <!-- CUSTOMIZE: Change data-project="project3" to link to your project, change button text -->
+                            <button class="btn btn-primary view-project" data-project="project2">View Project</button>
+                        </div>
+                        
+                        <div class="project-visual" data-stagger-group="projects">
+                            <img src="Images/project3.png" alt="Interactive Web Application project screenshot" loading="lazy" width="600" height="360">
+                        </div>
+                    </div>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-info fadeInRight">
+                            <h3 class="project-title">Ciphers<span class="text-gradient">-Please</span> </h3>
+                            <p class="project-description">A Game About Ciphering and unCiphering messages I worked as a UI developer in this game, but I had Exams so I didn't contribute well enough.</p>
+                            <button class="btn btn-primary view-project" data-project="project3">View Project</button>
+                        </div>
+                        
+                        <div class="project-visual" data-stagger-group="projects">
+                            <img src="Images/CiphersPleaseCover.jpg" alt="Interactive Web Application project screenshot" loading="lazy" width="600" height="360">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills" class="section skills-section">
+                <h2 class="section-title autoDisplay">My Skills 💪</h2>
+                
+                <div class="skills-grid">
+                    <!-- Frontend Skills -->
+                    <div class="skill-card autoBlur">
+                        <div class="skill-card-header">
+                            <i class="bx bx-brush" aria-hidden="true"></i>
+                            <h3>Frontend Development</h3>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>JavaScript</span>
+                                    <span class="skill-level">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>HTML & CSS</span>
+                                    <span class="skill-level">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>Responsive Design</span>
+                                    <span class="skill-level">88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>UI/UX Design</span>
+                                    <span class="skill-level">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Game Development Skills -->
+                    <div class="skill-card autoBlur">
+                        <div class="skill-card-header">
+                            <i class="bx bx-joystick" aria-hidden="true"></i>
+                            <h3>Game Development</h3>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>Godot Engine</span>
+                                    <span class="skill-level">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>3D Modeling</span>
+                                    <span class="skill-level">0%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 0%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>Game Design</span>
+                                    <span class="skill-level">60%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 60%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>Physics & Logic</span>
+                                    <span class="skill-level">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Programming & Tools -->
+                    <div class="skill-card autoBlur">
+                        <div class="skill-card-header">
+                            <i class="bx bx-code-block" aria-hidden="true"></i>
+                            <h3>Programming & Tools</h3>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>Python</span>
+                                    <span class="skill-level">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>Java</span>
+                                    <span class="skill-level">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>Git & Version Control</span>
+                                    <span class="skill-level">65%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 65%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>VS Code & IDEs</span>
+                                    <span class="skill-level">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <br class="desktop-only">
+                    <!-- Soft Skills -->
+                    <div class="skill-card autoBlur">
+                        <div class="skill-card-header">
+                            <i class='bx bxs-hand'></i>
+                            <h3>Soft Skills & Expertise</h3>
+                        </div>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>Problem Solving</span>
+                                    <span class="skill-level">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>Communication</span>
+                                    <span class="skill-level">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>Team Collaboration</span>
+                                    <span class="skill-level">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-label">
+                                    <span>Adaptability</span>
+                                    <span class="skill-level">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hobbies interests -->
+                    <div class="skill-card autoBlur">
+                        <div class="skill-card-header">
+                            <i class="bx bx-brush" aria-hidden="true"></i>
+                            <h3>Hobbies & Interests</h3>
+                        </div>
+                            <div class="skill-bars">
+                                <div class="skill-item">
+                                    <div class="skill-label">
+                                        <span>Chess</span>
+                                        <span class="skill-level">75%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-label">
+                                        <span>Poetry</span>
+                                        <span class="skill-level">60%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 60%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-label">
+                                        <span>Sports</span>
+                                        <span class="skill-level">30%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 30%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-label">
+                                        <span>Learning</span>
+                                        <span class="skill-level">75%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+                <!-- Tech Stack Showcase -->
+                <div class="tech-showcase">
+                    <h3 class="tech-showcase-title">Tech Stack & Technologies</h3>
+                    <div class="tech-carousel">
+                        <div class="tech-item" tabindex="0" data-skill="Unity" aria-label="Unity development skill" role="button">
+                            <img src="Images/10.png" alt="Unity icon" loading="lazy">
+                        </div>
+                        <div class="tech-item" tabindex="0" data-skill="JavaScript" aria-label="JavaScript programming skill" role="button">
+                            <img src="Images/6.png" alt="JavaScript icon" loading="lazy">
+                        </div>
+                        <div class="tech-item" tabindex="0" data-skill="HTML" aria-label="HTML development skill" role="button">
+                            <img src="Images/12.png" alt="HTML icon" loading="lazy">
+                        </div>
+                        <div class="tech-item" tabindex="0" data-skill="Godot" aria-label="Godot game development skill" role="button">
+                            <img src="Images/Godot_Slider.png" alt="Godot icon" loading="lazy">
+                        </div>
+                        <div class="tech-item" tabindex="0" data-skill="Tools" aria-label="Development tools skill" role="button">
+                            <img src="Images/Java.png" alt="Tool icon" loading="lazy">
+                        </div>
+                        <div class="tech-item" tabindex="0" data-skill="Frameworks" aria-label="Web frameworks skill" role="button">
+                            <img src="Images/python.png" alt="Framework icon" loading="lazy">
+                        </div>
+                        <div class="tech-item" tabindex="0" data-skill="General" aria-label="General development skill" role="button">
+                            <img src="Images/7.png" alt="Other icon" loading="lazy">
+                        </div>
+                    </div>
+
+                    <a href="#projects" class="btn btn-primary" style="margin-top: var(--space-lg); display: inline-flex; align-self: center;">
+                        <i class='bx bx-arrow-back' aria-hidden="true"></i>
+                        View My Projects
+                    </a>
+                </div>
+            </section>
+            <section id="contact" class="section contact-section">
+                <h2 class="section-title autoDisplay">Let's Talk 😊</h2>
+
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-links">
+                            <a href="https://t.me/Saaeb" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                                <i class='bx bxl-telegram'></i>
+                                Contact t.me/Saaeb
+                            </a>
+                            <a href="https://wa.me/9647733524820" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                                <i class='bx bxl-whatsapp'></i>
+                                +964 7733524820
+                            </a>
+                            <a href="mailto:saaebkirkuk@gmail.com" aria-label="Email">
+                                <i class='bx bx-envelope'></i>
+                                saaebkirkuk@gmail.com
+                            </a>
+                        </div>
+
+                        <div class="contact-social">
+                            <a href="https://github.com/saaeb1oq7" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                <i class='bx bxl-github'></i>
+                            </a>
+                            <a href="https://discord.com/" target="_blank" rel="noopener noreferrer" aria-label="Discord">
+                                <i class='bx bxl-discord-alt'></i>
+                            </a>
+                            <a href="https://t.me/Saaeb" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                                <i class='bx bxl-telegram'></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <p class="contact-intro">Looking for a new website or a game? Or want to collaborate on a project? Feel free to reach out — I'm open to new opportunities and challenges.</p>
+
+                        <form id="contactForm" class="contact-form" name="contact" method="POST" novalidate aria-describedby="formStatus">
+                            <div class="form-group">
+                                <label for="fullName">Full Name</label>
+                                <input id="fullName" name="from_name" type="text" placeholder="Your full name" required>
+                                <small class="error-message" aria-live="polite"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input id="email" name="from_email" type="email" placeholder="Your email address" required>
+                                <small class="error-message" aria-live="polite"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" placeholder="Share your thoughts" required></textarea>
+                                <small class="error-message" aria-live="polite"></small>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <i class='bx bx-send' aria-hidden="true"></i> 
+                                Send Message
+                            </button>
+                        </form>
+
+                        <div id="formStatus" class="form-status" aria-live="polite"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Copyrights © 2025 <span class="text-gradient">Saaeb Saad</span>. All rights <span class="text-gradient">reserved</span>.</p>
+        </footer>
+    </div>
+
+    <div id="status" class="sr-only" aria-live="polite"></div>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="app.js" defer></script>
+</body>
+</html>
